@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20261128 - 跨越时光的桥梁
+## 20261129 - 掠过海面
 
-###### 捷克布拉格老城区与伏尔塔瓦河
+###### 俯瞰挪威特罗姆瑟的索马若伊大桥
 
-![](https://www.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg)
 
 ## 归档
 
