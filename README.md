@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20261129 - 掠过海面
+## 20261130 - 滑移中的斯凯岛
 
-###### 俯瞰挪威特罗姆瑟的索马若伊大桥
+###### 奎雷英，特罗特尼什半岛，斯凯岛，苏格兰
 
-![](https://www.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg)
 
 ## 归档
 
