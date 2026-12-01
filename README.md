@@ -1,13 +1,14 @@
 # 每日壁纸
 
-## 20261130 - 滑移中的斯凯岛
+## 20261201 - 帝企鹅的家园
 
-###### 奎雷英，特罗特尼什半岛，斯凯岛，苏格兰
+###### 帝企鹅，毛德皇后地，南极洲
 
-![](https://www.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg)
 
 ## 归档
 
+| [202612](/202612/README.md)
 | [202611](/202611/README.md)
 | [202610](/202610/README.md)
 | [202609](/202609/README.md)
