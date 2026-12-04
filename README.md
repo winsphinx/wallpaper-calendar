@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20261201 - 帝企鹅的家园
+## 20261204 - 让野外的斑点身影长存
 
-###### 帝企鹅，毛德皇后地，南极洲
+###### 雌猎豹与幼崽，桑布鲁地区，肯尼亚
 
-![](https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg)
 
 ## 归档
 
