@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20261205 - 水岸边的生命
+## 20261206 - 童话般的全景
 
-###### 鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国
+###### 俯瞰多瑙河的渔人堡，布达佩斯，匈牙利
 
-![](https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg)
 
 ## 归档
 
