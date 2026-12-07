@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20261206 - 童话般的全景
+## 20261207 - 冬日的静谧雪境
 
-###### 俯瞰多瑙河的渔人堡，布达佩斯，匈牙利
+###### 喀纳斯冬日雪景，新疆，中国
 
-![](https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg)
 
 ## 归档
 
