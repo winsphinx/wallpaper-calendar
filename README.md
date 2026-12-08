@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20261207 - 冬日的静谧雪境
+## 20261208 - 北极光之舞
 
-###### 喀纳斯冬日雪景，新疆，中国
+###### 北极光下白雪覆盖的森林，莱维，拉普兰，芬兰
 
-![](https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg)
 
 ## 归档
 
