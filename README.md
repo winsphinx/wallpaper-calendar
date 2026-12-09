@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20261208 - 北极光之舞
+## 20261209 - 历史的金色光芒
 
-###### 北极光下白雪覆盖的森林，莱维，拉普兰，芬兰
+###### 阿波罗神庙，锡德古城，安塔利亚，土耳其
 
-![](https://www.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg)
 
 ## 归档
 
