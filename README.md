@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20261209 - 历史的金色光芒
+## 20261210 - 荒野的呼吸
 
-###### 阿波罗神庙，锡德古城，安塔利亚，土耳其
+###### 黎明时分的黇鹿，柴郡，英格兰
 
-![](https://www.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg)
 
 ## 归档
 
