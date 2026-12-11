@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20261210 - 荒野的呼吸
+## 20261211 - 礼赞大自然的巨人
 
-###### 黎明时分的黇鹿，柴郡，英格兰
+###### 喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度
 
-![](https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg)
 
 ## 归档
 
