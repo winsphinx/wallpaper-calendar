@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20261211 - 礼赞大自然的巨人
+## 20261212 - 礼赞节日宠儿
 
-###### 喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度
+###### 一品红植株
 
-![](https://www.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg)
 
 ## 归档
 
