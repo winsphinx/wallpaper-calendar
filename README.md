@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20261212 - 礼赞节日宠儿
+## 20261213 - 身形虽小，强健坚韧
 
-###### 一品红植株
+###### 夕阳下的冰岛马
 
-![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg)
 
 ## 归档
 
