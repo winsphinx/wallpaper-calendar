@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20261213 - 身形虽小，强健坚韧
+## 20261214 - 观鸟爱好者，集合！
 
-###### 夕阳下的冰岛马
+###### 暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国
 
-![](https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg)
 
 ## 归档
 
