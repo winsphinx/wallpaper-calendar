@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20261214 - 观鸟爱好者，集合！
+## 20261216 - 白雪与山辉
 
-###### 暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国
+###### 日出时的云杉林与群山，波克卢卡，斯洛文尼亚
 
-![](https://www.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg)
 
 ## 归档
 
