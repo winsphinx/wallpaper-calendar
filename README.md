@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20261217 - 沿途皆是风景
+## 20261218 - 灵感闪耀的光芒
 
-###### 第一只见川桥梁，福岛县，日本
+###### 韦内雷港，拉斯佩齐亚，意大利
 
-![](https://www.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg)
 
 ## 归档
 
