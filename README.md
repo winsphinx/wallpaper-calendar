@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20261218 - 灵感闪耀的光芒
+## 20261219 - 黑白相映的冬天
 
-###### 韦内雷港，拉斯佩齐亚，意大利
+###### 两只正在爬树的大熊猫，四川省，中国
 
-![](https://www.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg)
 
 ## 归档
 
