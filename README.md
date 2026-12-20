@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20261219 - 黑白相映的冬天
+## 20261220 - 温暖极夜
 
-###### 两只正在爬树的大熊猫，四川省，中国
+###### 哈姆诺伊上空的北极光，挪威
 
-![](https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg)
 
 ## 归档
 
