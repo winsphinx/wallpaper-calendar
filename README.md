@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20261220 - 温暖极夜
+## 20261221 - 班夫的美景
 
-###### 哈姆诺伊上空的北极光，挪威
+###### 梦莲湖，班夫国家公园，加拿大
 
-![](https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg)
 
 ## 归档
 
