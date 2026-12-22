@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20261221 - 班夫的美景
+## 20261222 - 最长之夜的金色光芒
 
-###### 梦莲湖，班夫国家公园，加拿大
+###### 七孔桥，昆明湖，颐和园，北京，中国
 
-![](https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg)
 
 ## 归档
 
