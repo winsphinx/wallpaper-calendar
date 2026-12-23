@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20261222 - 最长之夜的金色光芒
+## 20261223 - 披上璀璨灯饰
 
-###### 七孔桥，昆明湖，颐和园，北京，中国
+###### 穹顶餐厅，爱丁堡，苏格兰
 
-![](https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg)
 
 ## 归档
 
