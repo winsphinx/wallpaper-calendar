@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20261223 - 披上璀璨灯饰
+## 20261224 - 圣诞节前夜
 
-###### 穹顶餐厅，爱丁堡，苏格兰
+###### 圣诞集市上的雪花球，萨尔茨堡，奥地利
 
-![](https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg)
 
 ## 归档
 
