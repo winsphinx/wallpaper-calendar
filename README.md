@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20261224 - 圣诞节前夜
+## 20261225 - 节日快乐！
 
-###### 圣诞集市上的雪花球，萨尔茨堡，奥地利
+###### 冬日里的驯鹿，拉普兰大区，芬兰
 
-![](https://www.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg)
 
 ## 归档
 
