@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20261225 - 节日快乐！
+## 20261226 - 去户外透透气
 
-###### 冬日里的驯鹿，拉普兰大区，芬兰
+###### 峰区国家公园，德比郡，英格兰
 
-![](https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg)
 
 ## 归档
 
