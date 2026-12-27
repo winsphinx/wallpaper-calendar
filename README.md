@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20261226 - 去户外透透气
+## 20261227 - 冰山诞生的地方
 
-###### 峰区国家公园，德比郡，英格兰
+###### 北极光，伊卢利萨特上空，格陵兰岛
 
-![](https://www.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg)
 
 ## 归档
 
