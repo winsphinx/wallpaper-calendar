@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20261227 - 冰山诞生的地方
+## 20261228 - 砂岩上的雕刻
 
-###### 北极光，伊卢利萨特上空，格陵兰岛
+###### 萨斯巴胡神庙，瓜廖尔堡，中央邦，印度
 
-![](https://www.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg)
 
 ## 归档
 
