@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20261228 - 砂岩上的雕刻
+## 20261229 - 初尝巧克力山
 
-###### 萨斯巴胡神庙，瓜廖尔堡，中央邦，印度
+###### 巧克力山，薄荷岛，菲律宾
 
-![](https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg)
 
 ## 归档
 
