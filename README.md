@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20261229 - 初尝巧克力山
+## 20261230 - 云端堡垒
 
-###### 巧克力山，薄荷岛，菲律宾
+###### 卡拉肖堡，阿布鲁佐大区，意大利
 
-![](https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg)
 
 ## 归档
 
