@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20261230 - 云端堡垒
+## 20261231 - 再见，2026！
 
-###### 卡拉肖堡，阿布鲁佐大区，意大利
+###### 跨年夜午夜的大本钟，伦敦，英格兰
 
-![](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg)
 
 ## 归档
 
