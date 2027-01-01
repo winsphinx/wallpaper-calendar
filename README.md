@@ -1,13 +1,14 @@
 # 每日壁纸
 
-## 20261231 - 再见，2026！
+## 20270101 - 新年小憩
 
-###### 跨年夜午夜的大本钟，伦敦，英格兰
+###### 在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚
 
-![](https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg)
 
 ## 归档
 
+| [202701](/202701/README.md)
 | [202612](/202612/README.md)
 | [202611](/202611/README.md)
 | [202610](/202610/README.md)
