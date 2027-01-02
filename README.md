@@ -1,10 +1,10 @@
 # 每日壁纸
 
-## 20270101 - 新年小憩
+## 20270102 - 群峰挺立，湖光映照
 
-###### 在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚
+###### 倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国
 
-![](https://www.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_UHD.jpg)
 
 ## 归档
 
